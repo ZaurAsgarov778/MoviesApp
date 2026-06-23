@@ -3,7 +3,7 @@
 //  Tvmaze
 //
 //  Created by Zaur Asgarov on 06.05.26.
-//
+// mekteb 210
 
 import SwiftUI
 
