@@ -1,7 +1,7 @@
 //
 //  EpisodeModel.swift
 //  Tvmaze
-//
+// semender habil
 //  Created by Zaur Asgarov on 19.05.26.
 //
 
